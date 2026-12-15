@@ -1,3 +1,18 @@
+# 0iq AEO Audit
+
+> A free Claude Code skill that checks whether ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews name your brand, who they name instead, and which sources they cite. Maintained by [0iq Marketing](https://0iq.marketing), an answer engine optimisation agency in Nice, France.
+
+This is a fork of [best-aeo-skill](https://github.com/metawhisp/best-aeo-skill) by bestaeoskill, released under the MIT licence. All credit for the original audit engine goes to its authors. What 0iq adds:
+
+- **Crypto preset:** 15 buyer questions for exchanges, wallets, tokens and DeFi (`presets/crypto.md`).
+- **Report footer** linking to a human-led audit.
+
+Want AI to name you? [0iq AEO audit from €490 → 0iq.marketing](https://0iq.marketing)
+
+---
+
+## Original project README
+
 # best-aeo-skill
 
 > The best AEO/GEO skill for Claude Code. Audit, fix, and monitor your website's visibility across ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews. 100+ optimization techniques, 33 evidence collectors, 4-vector composite GEO Score. Built on the peer-reviewed Princeton KDD 2024 paper. Free, MIT-licensed.
