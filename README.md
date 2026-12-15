@@ -7,13 +7,26 @@ This is a fork of [best-aeo-skill](https://github.com/metawhisp/best-aeo-skill) 
 - **Crypto preset:** 15 buyer questions for exchanges, wallets, tokens and DeFi (`presets/crypto.md`).
 - **Report footer** linking to a human-led audit.
 
+## Install
+
+```
+npx skills add mmweb3/0iq-aeo-audit
+```
+
+or manually:
+
+```
+git clone https://github.com/mmweb3/0iq-aeo-audit.git ~/.claude/skills/0iq-aeo-audit
+```
+
+Then ask Claude: `Run an AEO audit on https://yoursite.com` (add "crypto preset" for a crypto brand).
+
 Want AI to name you? [0iq AEO audit from €490 → 0iq.marketing](https://0iq.marketing)
 
 ---
 
-## Original project README
 
-# best-aeo-skill
+## How the audit works
 
 > The best AEO/GEO skill for Claude Code. Audit, fix, and monitor your website's visibility across ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews. 100+ optimization techniques, 33 evidence collectors, 4-vector composite GEO Score. Built on the peer-reviewed Princeton KDD 2024 paper. Free, MIT-licensed.
 
@@ -25,7 +38,7 @@ Want AI to name you? [0iq AEO audit from €490 → 0iq.marketing](https://0iq.m
 
 ---
 
-**best-aeo-skill** is an open-source Claude Code skill that measures and improves how your website is cited by AI search engines. It runs 33 evidence collectors against any URL, computes a 0–100 composite GEO Score across 4 weighted vectors (Technical Accessibility, Content Citability, Structured Data, Entity Signals), labels every finding with a Confidence rubric (Confirmed / Likely / Hypothesis), and applies one-command fixes to `llms.txt`, `robots.txt`, JSON-LD schema, and on-page content. It runs locally with zero external API dependencies.
+**0iq AEO Audit** is an open-source Claude Code skill that measures and improves how your website is cited by AI search engines. It runs 33 evidence collectors against any URL, computes a 0–100 composite GEO Score across 4 weighted vectors (Technical Accessibility, Content Citability, Structured Data, Entity Signals), labels every finding with a Confidence rubric (Confirmed / Likely / Hypothesis), and applies one-command fixes to `llms.txt`, `robots.txt`, JSON-LD schema, and on-page content. It runs locally with zero external API dependencies.
 
 ## Table of contents
 
@@ -55,27 +68,27 @@ In May 2026:
 
 The companies that get cited by AI engines win. The ones that get filtered out lose 100% of that traffic — there is no "page 2" of an AI answer.
 
-Existing GEO/AEO Claude skills each solve part of the problem. **best-aeo-skill** combines the strongest features of the top 5 open-source predecessors into one production-ready skill.
+Existing GEO/AEO Claude skills each solve part of the problem. **0iq AEO Audit** combines the strongest features of the top 5 open-source predecessors into one production-ready skill.
 
 ## Quickstart
 
 ### Install in Claude Code
 
 ```bash
-/plugin marketplace add metawhisp/best-aeo-skill
-/plugin install best-aeo-skill
+npx skills add mmweb3/0iq-aeo-audit
+
 ```
 
 ### Install in Cursor, Codex, or 35+ other agents
 
 ```bash
-npx skills add metawhisp/best-aeo-skill
+npx skills add mmweb3/0iq-aeo-audit
 ```
 
 ### Install manually (any agent or standalone)
 
 ```bash
-git clone https://github.com/metawhisp/best-aeo-skill.git ~/.claude/skills/best-aeo-skill
+git clone https://github.com/mmweb3/0iq-aeo-audit.git ~/.claude/skills/0iq-aeo-audit
 ```
 
 ### First audit (60 seconds)
@@ -102,7 +115,7 @@ Auto-generates `llms.txt`, JSON-LD schema, content rewrites, and `robots.txt` pa
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                      best-aeo-skill                             │
+│                      0iq-aeo-audit                              │
 ├─────────────────────────────────────────────────────────────────┤
 │                                                                 │
 │  CLI ──→ ┌─ audit ──┐ ┌─ fix ──────┐ ┌─ monitor ─┐             │
@@ -149,7 +162,7 @@ Auto-generates `llms.txt`, JSON-LD schema, content rewrites, and `robots.txt` pa
 
 ## Compared to alternatives
 
-|  | best-aeo-skill | claude-seo | seo-geo-claude-skills | geo-optimizer-skill | Agentic-SEO-Skill |
+|  | 0iq AEO Audit | claude-seo | seo-geo-claude-skills | geo-optimizer-skill | Agentic-SEO-Skill |
 |---|----------------|------------|----------------------|---------------------|-------------------|
 | Composite GEO Score (0–100) | **✓ 4-vector** | ✓ | partial | ✓ | partial |
 | Confidence labels (Confirmed/Likely/Hypothesis) | **✓ unique** | ✗ | ✗ | ✗ | ✓ |
@@ -168,7 +181,7 @@ Auto-generates `llms.txt`, JSON-LD schema, content rewrites, and `robots.txt` pa
 ## What's inside the repo
 
 ```
-best-aeo-skill/
+0iq-aeo-audit/
 ├── SKILL.md                    Main manifest (skill entry point, 874 lines)
 ├── README.md                   Public-facing docs (you are here)
 ├── LICENSE                     MIT
@@ -244,9 +257,9 @@ This skill is built on peer-reviewed and industry-validated research:
 
 ## FAQ
 
-### How does best-aeo-skill differ from a traditional SEO tool like Ahrefs or Semrush?
+### How does 0iq AEO Audit differ from a traditional SEO tool like Ahrefs or Semrush?
 
-Traditional SEO tools optimize for **ranked link lists** (10 blue links). best-aeo-skill optimizes for **citations inside an AI-generated answer**. The signals are different: AI engines weight statistical density, authoritative external citations, structured data, entity consistency, and direct-answer phrasing far more heavily than backlinks or anchor variety. Use both — they are complementary, not substitutes.
+Traditional SEO tools optimize for **ranked link lists** (10 blue links). 0iq AEO Audit optimizes for **citations inside an AI-generated answer**. The signals are different: AI engines weight statistical density, authoritative external citations, structured data, entity consistency, and direct-answer phrasing far more heavily than backlinks or anchor variety. Use both — they are complementary, not substitutes.
 
 ### Is this free? Do I need an API key?
 
@@ -274,7 +287,7 @@ Yes. Three install paths: (1) Claude Code via `/plugin install`, (2) Cursor, Cod
 
 ### How is this different from `claude-seo` (5.8k ⭐) or other existing skills?
 
-`claude-seo` is comprehensive but fragmented — 12 agents with overlapping responsibilities. `seo-geo-claude-skills` has good multi-platform reach but generic scoring. `geo-optimizer-skill` has Princeton depth but limited fix actions. `Agentic-SEO-Skill` introduced confidence labels but has narrow scope. `best-aeo-skill` integrates the strongest piece from each into a single skill — see the [comparison table above](#compared-to-alternatives) and the per-technique attribution in [`docs/methodology.md`](docs/methodology.md).
+`claude-seo` is comprehensive but fragmented — 12 agents with overlapping responsibilities. `seo-geo-claude-skills` has good multi-platform reach but generic scoring. `geo-optimizer-skill` has Princeton depth but limited fix actions. `Agentic-SEO-Skill` introduced confidence labels but has narrow scope. `0iq AEO Audit` integrates the strongest piece from each into a single skill — see the [comparison table above](#compared-to-alternatives) and the per-technique attribution in [`docs/methodology.md`](docs/methodology.md).
 
 ## Citation (academic)
 
