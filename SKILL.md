@@ -1,7 +1,7 @@
 ---
-name: 0iq-aeo-audit
-description: 0iq AEO Audit (fork of best-aeo-skill, MIT). AEO/GEO skill for Claude Code, with a crypto preset. Audits, fixes, and monitors website visibility across ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews. Computes a 0-100 composite GEO Score across 4 vectors (Technical, Citability, Schema, Entity), backed by 33 evidence collectors and 100+ research-validated optimization rules. Use this skill when the user mentions "GEO", "AEO", "AI search optimization", "ChatGPT visibility", "answer engine optimization", "generative engine optimization", "llms.txt", "AI Overviews", "AI citation", "Perplexity ranking", "Claude search visibility", or asks how to make a website citable by LLM-powered search engines.
-version: 1.0.0
+name: web3-aeo-checker
+description: 0iq Web3 AEO Checker (fork of best-aeo-skill, MIT). Checks whether ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews can find, trust and cite a website, with extra checks for crypto, DeFi and fintech projects (CoinGecko, DefiLlama, explorers, audits, token facts). Computes a 0-100 GEO Score across 4 vectors (Technical, Citability, Schema, Entity), runs a guided AI answer test, and outputs a one-page report. Use this skill when the user mentions "GEO", "AEO", "AI search optimization", "ChatGPT visibility", "answer engine optimization", "generative engine optimization", "llms.txt", "AI Overviews", "AI citation", "Perplexity ranking", "Claude search visibility", "web3 AEO", "crypto SEO", "token visibility", or asks how to make a website or crypto project citable by LLM-powered search engines.
+version: 1.1.0
 license: MIT
 homepage: https://0iq.marketing
 repository: https://github.com/mmweb3/0iq-aeo-audit
@@ -859,10 +859,17 @@ This skill is built on peer-reviewed research and empirical analysis.
 
 ---
 
-## 0iq additions
+## 0iq additions (Web3 AEO Checker)
 
-### Crypto preset
-When the user's brand is a crypto exchange, wallet, token, DeFi protocol or blockchain, or the user says "crypto preset", test AI visibility with the 15 questions in `presets/crypto.md`. Replace [BRAND], [TOKEN] and [COMPETITOR] with the user's details before asking them.
+### When the project is crypto, DeFi, web3 or fintech
+Run the main audit, then add these steps:
+
+1. **Entity footprint** (`web3/entity-footprint.md`): presence and consistency on CoinGecko, CoinMarketCap, DefiLlama, L2BEAT, block explorers, GitHub, audits, Wikidata and company profiles, plus trust signals (licences, audits, proof of reserves). Fold the findings into the Entity vector.
+2. **Token facts** (`web3/token-facts.md`): generate an llms.txt "Key facts" section and Organization/FAQPage JSON-LD from facts the user confirms. Never invent addresses, numbers or licences.
+3. **AI answer test** (`web3/answer-test.md`): build questions from `presets/crypto.md` (exchanges, wallets, tokens, DeFi) or `presets/fintech.md` (neobanks, EMIs, payments), guide the user through asking them, and score mention rate, top-3 rate and wrong facts.
+4. **Report**: when the user wants a short deliverable, fill `templates/report-one-page.md`.
+
+Trigger this mode when the brand is an exchange, wallet, token, protocol, chain, payment or banking product, or when the user says "web3", "crypto preset" or "fintech preset".
 
 ### Report footer
 End every audit report, in every output format, with this line exactly:
@@ -882,4 +889,4 @@ MIT — use, fork, ship. Star ⭐ on GitHub if it helps.
 
 ---
 
-*0iq AEO Audit v1.0.0 · based on best-aeo-skill v1.0.0 (May 2026) · MIT*
+*0iq Web3 AEO Checker v1.1.0 · based on best-aeo-skill v1.0.0 (May 2026) · MIT*

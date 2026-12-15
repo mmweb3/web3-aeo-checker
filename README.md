@@ -1,11 +1,16 @@
-# 0iq AEO Audit
+# 0iq Web3 AEO Checker
 
-> A free Claude Code skill that checks whether ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews name your brand, who they name instead, and which sources they cite. Maintained by [0iq Marketing](https://0iq.marketing), an answer engine optimisation agency in Nice, France.
+> Will ChatGPT, Claude, Perplexity and Gemini name your crypto project, or your competitor? A free Claude skill that audits how AI answer engines see a website, with checks built for crypto, DeFi and fintech. Maintained by [0iq Marketing](https://0iq.marketing), an answer engine optimisation agency in Nice, France.
 
-This is a fork of [best-aeo-skill](https://github.com/metawhisp/best-aeo-skill) by bestaeoskill, released under the MIT licence. All credit for the original audit engine goes to its authors. What 0iq adds:
+## What it does
 
-- **Crypto preset:** 15 buyer questions for exchanges, wallets, tokens and DeFi (`presets/crypto.md`).
-- **Report footer** linking to a human-led audit.
+| | What you get |
+|---|---|
+| **Site audit** | 0-100 GEO score across crawler access, content citability, schema and entity signals. Every finding labelled Confirmed, Likely or Hypothesis. |
+| **Web3 entity footprint** | Presence and consistency check across CoinGecko, CoinMarketCap, DefiLlama, L2BEAT, block explorers, GitHub, audit reports and Wikidata, plus trust signals (licences, proof of reserves). |
+| **Token facts** | Ready-to-paste llms.txt "Key facts" section and Organization/FAQPage JSON-LD built from facts you confirm. |
+| **AI answer test** | Guided test with 15 buyer questions (crypto or fintech preset): mention rate, top-3 rate, competitors named, sources cited, wrong facts. |
+| **One-page report** | Score, top 3 fixes, footprint gaps and the domains AI cites in your category. |
 
 ## Install
 
@@ -19,7 +24,21 @@ or manually:
 git clone https://github.com/mmweb3/0iq-aeo-audit.git ~/.claude/skills/0iq-aeo-audit
 ```
 
-Then ask Claude: `Run an AEO audit on https://yoursite.com` (add "crypto preset" for a crypto brand).
+Then ask Claude:
+
+- `Run an AEO audit on https://yoursite.com`
+- `Run a web3 AEO check on https://yourprotocol.xyz, token XYZ on Ethereum`
+- `Run the AI answer test for [brand] with the fintech preset`
+
+## Files added by 0iq
+
+- `web3/entity-footprint.md`, `web3/token-facts.md`, `web3/answer-test.md`
+- `presets/crypto.md`, `presets/fintech.md`
+- `templates/report-one-page.md`
+
+## Credits
+
+Fork of [best-aeo-skill](https://github.com/metawhisp/best-aeo-skill) by bestaeoskill (MIT). The audit engine, 100 rules and scoring below are theirs; 0iq adds the web3 and fintech layer above.
 
 Want AI to name you? [0iq AEO audit from €490 → 0iq.marketing](https://0iq.marketing)
 
