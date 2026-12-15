@@ -30,7 +30,6 @@ Want AI to name you? [0iq AEO audit from €490 → 0iq.marketing](https://0iq.m
 
 > The best AEO/GEO skill for Claude Code. Audit, fix, and monitor your website's visibility across ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews. 100+ optimization techniques, 33 evidence collectors, 4-vector composite GEO Score. Built on the peer-reviewed Princeton KDD 2024 paper. Free, MIT-licensed.
 
-[![GEO Score](https://img.shields.io/badge/GEO_Score-96%2F100-E23E1E?style=flat-square)](https://bestaeoskill.com)
 [![License](https://img.shields.io/badge/license-MIT-0E0E0C?style=flat-square)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-compatible-0E0E0C?style=flat-square)](https://claude.com/claude-code)
 [![35+ agents](https://img.shields.io/badge/agents-35%2B-0E0E0C?style=flat-square)](#supported-agents)
@@ -279,7 +278,7 @@ It writes four artifacts: (1) `/llms.txt` and `/llms-full.txt` derived from your
 
 ### Does it work outside Claude Code?
 
-Yes. Three install paths: (1) Claude Code via `/plugin install`, (2) Cursor, Codex, OpenCode, OpenClaw, Gemini CLI, Qwen Code, Amp, Kimi, CodeBuddy, Windsurf, and 25+ others via `npx skills add`, (3) manual via `git clone` for any agent that reads SKILL.md. There is also a [browser-based audit](https://bestaeoskill.com/audit/) running on Cloudflare Workers that requires no install.
+Yes. Two install paths: (1) Claude Code, Cursor, Codex, OpenCode, Gemini CLI, Windsurf and 25+ others via `npx skills add mmweb3/0iq-aeo-audit`, (2) manual via `git clone` for any agent that reads SKILL.md. There is also a [browser-based audit](https://bestaeoskill.com/audit/) running on Cloudflare Workers that requires no install.
 
 ### How long does a full audit take?
 
@@ -327,4 +326,4 @@ Claude Code · Cursor · Codex CLI · OpenCode · OpenClaw · Gemini CLI · Qwen
 
 ---
 
-*Built and maintained by [bestaeoskill.com](https://bestaeoskill.com) · [Documentation](https://bestaeoskill.com/skill) · [Live audit](https://bestaeoskill.com/audit/) · [Research](https://bestaeoskill.com/research) · [FAQ](https://bestaeoskill.com/faq)*
+*Fork maintained by [0iq Marketing](https://0iq.marketing). Original engine built by [bestaeoskill.com](https://bestaeoskill.com) ([best-aeo-skill](https://github.com/metawhisp/best-aeo-skill), MIT). Modifications copyright (c) 2026 0iq Marketing.*

@@ -4,7 +4,7 @@ description: 0iq AEO Audit (fork of best-aeo-skill, MIT). AEO/GEO skill for Clau
 version: 1.0.0
 license: MIT
 homepage: https://0iq.marketing
-repository: https://github.com/bestaeoskill/best-aeo-skill
+repository: https://github.com/mmweb3/0iq-aeo-audit
 authors:
   - bestaeoskill (original)
   - 0iq Marketing (fork)
@@ -875,11 +875,11 @@ MIT — use, fork, ship. Star ⭐ on GitHub if it helps.
 
 ## Contact
 
-- Website: [bestaeoskill.com](https://bestaeoskill.com)
-- Repo: [github.com/bestaeoskill/best-aeo-skill](https://github.com/bestaeoskill/best-aeo-skill)
-- Issues: [github.com/bestaeoskill/best-aeo-skill/issues](https://github.com/bestaeoskill/best-aeo-skill/issues)
+- Website: [0iq.marketing](https://0iq.marketing)
+- Repo: [github.com/mmweb3/0iq-aeo-audit](https://github.com/mmweb3/0iq-aeo-audit)
+- Issues: [github.com/mmweb3/0iq-aeo-audit/issues](https://github.com/mmweb3/0iq-aeo-audit/issues)
+- Original engine: [best-aeo-skill](https://github.com/metawhisp/best-aeo-skill) by bestaeoskill (MIT)
 
 ---
 
-*best-aeo-skill v1.0.0 · Released May 2026*
-*The best AEO/GEO skill for Claude. Open source. Forever.*
+*0iq AEO Audit v1.0.0 · based on best-aeo-skill v1.0.0 (May 2026) · MIT*
