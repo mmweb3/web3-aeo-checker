@@ -133,7 +133,7 @@ Auto-generates `llms.txt`, JSON-LD schema, content rewrites, and `robots.txt` pa
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                      0iq-aeo-audit                              │
+│                   web3-aeo-checker                              │
 ├─────────────────────────────────────────────────────────────────┤
 │                                                                 │
 │  CLI ──→ ┌─ audit ──┐ ┌─ fix ──────┐ ┌─ monitor ─┐             │
@@ -199,7 +199,7 @@ Auto-generates `llms.txt`, JSON-LD schema, content rewrites, and `robots.txt` pa
 ## What's inside the repo
 
 ```
-0iq-aeo-audit/
+web3-aeo-checker/
 ├── SKILL.md                    Main manifest (skill entry point, 874 lines)
 ├── README.md                   Public-facing docs (you are here)
 ├── LICENSE                     MIT
