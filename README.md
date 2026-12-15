@@ -15,13 +15,13 @@
 ## Install
 
 ```
-npx skills add mmweb3/0iq-aeo-audit
+npx skills add mmweb3/web3-aeo-checker
 ```
 
 or manually:
 
 ```
-git clone https://github.com/mmweb3/0iq-aeo-audit.git ~/.claude/skills/0iq-aeo-audit
+git clone https://github.com/mmweb3/web3-aeo-checker.git ~/.claude/skills/web3-aeo-checker
 ```
 
 Then ask Claude:
@@ -93,20 +93,20 @@ Existing GEO/AEO Claude skills each solve part of the problem. **0iq AEO Audit**
 ### Install in Claude Code
 
 ```bash
-npx skills add mmweb3/0iq-aeo-audit
+npx skills add mmweb3/web3-aeo-checker
 
 ```
 
 ### Install in Cursor, Codex, or 35+ other agents
 
 ```bash
-npx skills add mmweb3/0iq-aeo-audit
+npx skills add mmweb3/web3-aeo-checker
 ```
 
 ### Install manually (any agent or standalone)
 
 ```bash
-git clone https://github.com/mmweb3/0iq-aeo-audit.git ~/.claude/skills/0iq-aeo-audit
+git clone https://github.com/mmweb3/web3-aeo-checker.git ~/.claude/skills/web3-aeo-checker
 ```
 
 ### First audit (60 seconds)
@@ -297,7 +297,7 @@ It writes four artifacts: (1) `/llms.txt` and `/llms-full.txt` derived from your
 
 ### Does it work outside Claude Code?
 
-Yes. Two install paths: (1) Claude Code, Cursor, Codex, OpenCode, Gemini CLI, Windsurf and 25+ others via `npx skills add mmweb3/0iq-aeo-audit`, (2) manual via `git clone` for any agent that reads SKILL.md. There is also a [browser-based audit](https://bestaeoskill.com/audit/) running on Cloudflare Workers that requires no install.
+Yes. Two install paths: (1) Claude Code, Cursor, Codex, OpenCode, Gemini CLI, Windsurf and 25+ others via `npx skills add mmweb3/web3-aeo-checker`, (2) manual via `git clone` for any agent that reads SKILL.md. There is also a [browser-based audit](https://bestaeoskill.com/audit/) running on Cloudflare Workers that requires no install.
 
 ### How long does a full audit take?
 

@@ -4,7 +4,7 @@ description: 0iq Web3 AEO Checker (fork of best-aeo-skill, MIT). Checks whether 
 version: 1.1.0
 license: MIT
 homepage: https://0iq.marketing
-repository: https://github.com/mmweb3/0iq-aeo-audit
+repository: https://github.com/mmweb3/web3-aeo-checker
 authors:
   - bestaeoskill (original)
   - 0iq Marketing (fork)
@@ -883,8 +883,8 @@ MIT — use, fork, ship. Star ⭐ on GitHub if it helps.
 ## Contact
 
 - Website: [0iq.marketing](https://0iq.marketing)
-- Repo: [github.com/mmweb3/0iq-aeo-audit](https://github.com/mmweb3/0iq-aeo-audit)
-- Issues: [github.com/mmweb3/0iq-aeo-audit/issues](https://github.com/mmweb3/0iq-aeo-audit/issues)
+- Repo: [github.com/mmweb3/web3-aeo-checker](https://github.com/mmweb3/web3-aeo-checker)
+- Issues: [github.com/mmweb3/web3-aeo-checker/issues](https://github.com/mmweb3/web3-aeo-checker/issues)
 - Original engine: [best-aeo-skill](https://github.com/metawhisp/best-aeo-skill) by bestaeoskill (MIT)
 
 ---
