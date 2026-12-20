@@ -7,7 +7,7 @@ homepage: https://0iq.marketing
 repository: https://github.com/mmweb3/web3-aeo-checker
 authors:
   - bestaeoskill (original)
-  - 0iq Marketing (fork)
+  - Oleksii Sorokin, 0iq Marketing (fork)
 keywords:
   - geo
   - aeo
@@ -882,6 +882,7 @@ MIT — use, fork, ship. Star ⭐ on GitHub if it helps.
 
 ## Contact
 
+- Author: Oleksii Sorokin, founder of 0iq Marketing
 - Website: [0iq.marketing](https://0iq.marketing)
 - Repo: [github.com/mmweb3/web3-aeo-checker](https://github.com/mmweb3/web3-aeo-checker)
 - Issues: [github.com/mmweb3/web3-aeo-checker/issues](https://github.com/mmweb3/web3-aeo-checker/issues)

@@ -1,6 +1,6 @@
 # 0iq Web3 AEO Checker
 
-> Will ChatGPT, Claude, Perplexity and Gemini name your crypto project, or your competitor? A free Claude skill that audits how AI answer engines see a website, with checks built for crypto, DeFi and fintech. Maintained by [0iq Marketing](https://0iq.marketing), an answer engine optimisation agency in Nice, France.
+> Will ChatGPT, Claude, Perplexity and Gemini name your crypto project, or your competitor? A free Claude skill that audits how AI answer engines see a website, with checks built for crypto, DeFi and fintech. Built and maintained by Oleksii Sorokin, founder of [0iq Marketing](https://0iq.marketing), an answer engine optimisation agency in Nice, France.
 
 ## What it does
 
@@ -57,7 +57,7 @@ Want AI to name you? [0iq AEO audit from €490 → 0iq.marketing](https://0iq.m
 
 ---
 
-**0iq AEO Audit** is an open-source Claude Code skill that measures and improves how your website is cited by AI search engines. It runs 33 evidence collectors against any URL, computes a 0–100 composite GEO Score across 4 weighted vectors (Technical Accessibility, Content Citability, Structured Data, Entity Signals), labels every finding with a Confidence rubric (Confirmed / Likely / Hypothesis), and applies one-command fixes to `llms.txt`, `robots.txt`, JSON-LD schema, and on-page content. It runs locally with zero external API dependencies.
+**0iq Web3 AEO Checker** is an open-source Claude Code skill that measures and improves how your website is cited by AI search engines. It runs 33 evidence collectors against any URL, computes a 0–100 composite GEO Score across 4 weighted vectors (Technical Accessibility, Content Citability, Structured Data, Entity Signals), labels every finding with a Confidence rubric (Confirmed / Likely / Hypothesis), and applies one-command fixes to `llms.txt`, `robots.txt`, JSON-LD schema, and on-page content. It runs locally with zero external API dependencies.
 
 ## Table of contents
 
@@ -87,7 +87,7 @@ In May 2026:
 
 The companies that get cited by AI engines win. The ones that get filtered out lose 100% of that traffic — there is no "page 2" of an AI answer.
 
-Existing GEO/AEO Claude skills each solve part of the problem. **0iq AEO Audit** combines the strongest features of the top 5 open-source predecessors into one production-ready skill.
+Existing GEO/AEO Claude skills each solve part of the problem. **0iq Web3 AEO Checker** combines the strongest features of the top 5 open-source predecessors into one production-ready skill.
 
 ## Quickstart
 
@@ -181,7 +181,7 @@ Auto-generates `llms.txt`, JSON-LD schema, content rewrites, and `robots.txt` pa
 
 ## Compared to alternatives
 
-|  | 0iq AEO Audit | claude-seo | seo-geo-claude-skills | geo-optimizer-skill | Agentic-SEO-Skill |
+|  | 0iq Web3 AEO Checker | claude-seo | seo-geo-claude-skills | geo-optimizer-skill | Agentic-SEO-Skill |
 |---|----------------|------------|----------------------|---------------------|-------------------|
 | Composite GEO Score (0–100) | **✓ 4-vector** | ✓ | partial | ✓ | partial |
 | Confidence labels (Confirmed/Likely/Hypothesis) | **✓ unique** | ✗ | ✗ | ✗ | ✓ |
@@ -276,9 +276,9 @@ This skill is built on peer-reviewed and industry-validated research:
 
 ## FAQ
 
-### How does 0iq AEO Audit differ from a traditional SEO tool like Ahrefs or Semrush?
+### How does 0iq Web3 AEO Checker differ from a traditional SEO tool like Ahrefs or Semrush?
 
-Traditional SEO tools optimize for **ranked link lists** (10 blue links). 0iq AEO Audit optimizes for **citations inside an AI-generated answer**. The signals are different: AI engines weight statistical density, authoritative external citations, structured data, entity consistency, and direct-answer phrasing far more heavily than backlinks or anchor variety. Use both — they are complementary, not substitutes.
+Traditional SEO tools optimize for **ranked link lists** (10 blue links). 0iq Web3 AEO Checker optimizes for **citations inside an AI-generated answer**. The signals are different: AI engines weight statistical density, authoritative external citations, structured data, entity consistency, and direct-answer phrasing far more heavily than backlinks or anchor variety. Use both — they are complementary, not substitutes.
 
 ### Is this free? Do I need an API key?
 
@@ -306,7 +306,7 @@ Yes. Two install paths: (1) Claude Code, Cursor, Codex, OpenCode, Gemini CLI, Wi
 
 ### How is this different from `claude-seo` (5.8k ⭐) or other existing skills?
 
-`claude-seo` is comprehensive but fragmented — 12 agents with overlapping responsibilities. `seo-geo-claude-skills` has good multi-platform reach but generic scoring. `geo-optimizer-skill` has Princeton depth but limited fix actions. `Agentic-SEO-Skill` introduced confidence labels but has narrow scope. `0iq AEO Audit` integrates the strongest piece from each into a single skill — see the [comparison table above](#compared-to-alternatives) and the per-technique attribution in [`docs/methodology.md`](docs/methodology.md).
+`claude-seo` is comprehensive but fragmented — 12 agents with overlapping responsibilities. `seo-geo-claude-skills` has good multi-platform reach but generic scoring. `geo-optimizer-skill` has Princeton depth but limited fix actions. `Agentic-SEO-Skill` introduced confidence labels but has narrow scope. `0iq Web3 AEO Checker` integrates the strongest piece from each into a single skill — see the [comparison table above](#compared-to-alternatives) and the per-technique attribution in [`docs/methodology.md`](docs/methodology.md).
 
 ## Citation (academic)
 
@@ -346,4 +346,4 @@ Claude Code · Cursor · Codex CLI · OpenCode · OpenClaw · Gemini CLI · Qwen
 
 ---
 
-*Fork maintained by [0iq Marketing](https://0iq.marketing). Original engine built by [bestaeoskill.com](https://bestaeoskill.com) ([best-aeo-skill](https://github.com/metawhisp/best-aeo-skill), MIT). Modifications copyright (c) 2026 0iq Marketing.*
+*Fork maintained by Oleksii Sorokin, [0iq Marketing](https://0iq.marketing). Original engine built by [bestaeoskill.com](https://bestaeoskill.com) ([best-aeo-skill](https://github.com/metawhisp/best-aeo-skill), MIT). Modifications copyright (c) 2026 Oleksii Sorokin, 0iq Marketing.*
