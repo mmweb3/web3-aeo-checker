@@ -15,6 +15,14 @@
 
 ## Install
 
+In Claude Code (plugin, one step):
+
+```
+/plugin install web3-aeo-checker --marketplace mmweb3/web3-aeo-checker
+```
+
+In Claude Code, Cursor, Codex and other agents:
+
 ```
 npx skills add mmweb3/web3-aeo-checker
 ```
@@ -94,6 +102,8 @@ Existing GEO/AEO Claude skills each solve part of the problem. **0iq Web3 AEO Ch
 ### Install in Claude Code
 
 ```bash
+/plugin install web3-aeo-checker --marketplace mmweb3/web3-aeo-checker
+# or
 npx skills add mmweb3/web3-aeo-checker
 
 ```

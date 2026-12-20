@@ -1,0 +1,28 @@
+{
+  "name": "0iq-marketing",
+  "owner": {
+    "name": "Oleksii Sorokin, 0iq Marketing",
+    "email": "hello@0iq.marketing",
+    "url": "https://0iq.marketing"
+  },
+  "metadata": {
+    "description": "Claude skills by 0iq Marketing (Oleksii Sorokin): AI search visibility checks for crypto, DeFi and fintech.",
+    "version": "1.2.0"
+  },
+  "plugins": [
+    {
+      "name": "web3-aeo-checker",
+      "source": "./",
+      "strict": false,
+      "description": "0iq Web3 AEO Checker by Oleksii Sorokin, 0iq Marketing: checks whether ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews can find, trust and cite a website, with extra checks for crypto, DeFi and fintech. GEO score, entity footprint, token facts, AI answer test.",
+      "version": "1.2.0",
+      "author": { "name": "Oleksii Sorokin, 0iq Marketing", "email": "hello@0iq.marketing", "url": "https://0iq.marketing" },
+      "homepage": "https://0iq.marketing",
+      "repository": "https://github.com/mmweb3/web3-aeo-checker",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["aeo", "geo", "ai-search", "seo", "crypto", "defi", "web3", "llms-txt"],
+      "skills": ["./"]
+    }
+  ]
+}
