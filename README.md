@@ -39,6 +39,12 @@ Then ask Claude:
 - `Run a web3 AEO check on https://yourprotocol.xyz, token XYZ on Ethereum`
 - `Run the AI answer test for [brand] with the fintech preset`
 
+## Guides
+
+- [Is AEO just SEO? How to check if AI recommends you](https://0iq.marketing/blog/is-aeo-just-seo-how-to-check-if-ai-recommends-you/)
+- [CoinGecko, CoinMarketCap, DefiLlama: the listings checklist AI assistants read](https://0iq.marketing/blog/coingecko-coinmarketcap-defillama-the-listings-checklist-ai-assistants-read/)
+- [What is AEO for crypto?](https://0iq.marketing/blog/what-is-aeo-for-crypto/)
+
 ## Files added by 0iq
 
 - `web3/entity-footprint.md`, `web3/token-facts.md`, `web3/answer-test.md`
