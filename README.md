@@ -10,6 +10,7 @@
 | **Web3 entity footprint** | Presence and consistency check across CoinGecko, CoinMarketCap, DefiLlama, L2BEAT, block explorers, GitHub, audit reports and Wikidata, plus trust signals (licences, proof of reserves). |
 | **Token facts** | Ready-to-paste llms.txt "Key facts" section and Organization/FAQPage JSON-LD built from facts you confirm. |
 | **AI answer test** | Guided test with 15 buyer questions (crypto or fintech preset): mention rate, top-3 rate, competitors named, sources cited, wrong facts. |
+| **Why the competitor won** | Asks each assistant why it picked a competitor, then checks every stated reason against the sources it cited and your footprint gaps, labelled Confirmed or Hypothesis. |
 | **One-page report** | Score, top 3 fixes, footprint gaps and the domains AI cites in your category. |
 
 ## Install

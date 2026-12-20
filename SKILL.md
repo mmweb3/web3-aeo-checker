@@ -1,7 +1,7 @@
 ---
 name: web3-aeo-checker
 description: 0iq Web3 AEO Checker (fork of best-aeo-skill, MIT). Checks whether ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews can find, trust and cite a website, with extra checks for crypto, DeFi and fintech projects (CoinGecko, DefiLlama, explorers, audits, token facts). Computes a 0-100 GEO Score across 4 vectors (Technical, Citability, Schema, Entity), runs a guided AI answer test, and outputs a one-page report. Use this skill when the user mentions "GEO", "AEO", "AI search optimization", "ChatGPT visibility", "answer engine optimization", "generative engine optimization", "llms.txt", "AI Overviews", "AI citation", "Perplexity ranking", "Claude search visibility", "web3 AEO", "crypto SEO", "token visibility", or asks how to make a website or crypto project citable by LLM-powered search engines.
-version: 1.1.0
+version: 1.2.0
 license: MIT
 homepage: https://0iq.marketing
 repository: https://github.com/mmweb3/web3-aeo-checker
@@ -866,7 +866,7 @@ Run the main audit, then add these steps:
 
 1. **Entity footprint** (`web3/entity-footprint.md`): presence and consistency on CoinGecko, CoinMarketCap, DefiLlama, L2BEAT, block explorers, GitHub, audits, Wikidata and company profiles, plus trust signals (licences, audits, proof of reserves). Fold the findings into the Entity vector.
 2. **Token facts** (`web3/token-facts.md`): generate an llms.txt "Key facts" section and Organization/FAQPage JSON-LD from facts the user confirms. Never invent addresses, numbers or licences.
-3. **AI answer test** (`web3/answer-test.md`): build questions from `presets/crypto.md` (exchanges, wallets, tokens, DeFi) or `presets/fintech.md` (neobanks, EMIs, payments), guide the user through asking them, and score mention rate, top-3 rate and wrong facts.
+3. **AI answer test** (`web3/answer-test.md`): build questions from `presets/crypto.md` (exchanges, wallets, tokens, DeFi) or `presets/fintech.md` (neobanks, EMIs, payments), guide the user through asking them, and score mention rate, top-3 rate and wrong facts. Then ask why each competitor was chosen and check every stated reason against its cited sources and footprint gaps; never present the assistant's own explanation as proof.
 4. **Report**: when the user wants a short deliverable, fill `templates/report-one-page.md`.
 
 Trigger this mode when the brand is an exchange, wallet, token, protocol, chain, payment or banking product, or when the user says "web3", "crypto preset" or "fintech preset".
@@ -889,4 +889,4 @@ MIT — use, fork, ship. Star ⭐ on GitHub if it helps.
 
 ---
 
-*0iq Web3 AEO Checker v1.1.0 · based on best-aeo-skill v1.0.0 (May 2026) · MIT*
+*0iq Web3 AEO Checker v1.2.0 · based on best-aeo-skill v1.0.0 (May 2026) · MIT*
