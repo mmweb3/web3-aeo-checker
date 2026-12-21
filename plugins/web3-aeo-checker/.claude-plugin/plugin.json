@@ -1,5 +1,6 @@
 {
   "name": "web3-aeo-checker",
+  "displayName": "0iq Web3 AEO Checker",
   "version": "1.2.0",
   "description": "0iq Web3 AEO Checker by Oleksii Sorokin, 0iq Marketing: checks whether ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews can find, trust and cite a website, with extra checks for crypto, DeFi and fintech. GEO score, entity footprint, token facts, AI answer test.",
   "author": {
@@ -9,8 +10,20 @@
   },
   "homepage": "https://0iq.marketing",
   "repository": "https://github.com/mmweb3/web3-aeo-checker",
+  "documentationUrl": "https://github.com/mmweb3/web3-aeo-checker#readme",
+  "supportUrl": "https://github.com/mmweb3/web3-aeo-checker/issues",
+  "privacyPolicyUrl": "https://0iq.marketing/legal/#privacy",
   "license": "MIT",
-  "keywords": ["aeo", "geo", "ai-search", "seo", "crypto", "defi", "web3", "llms-txt"],
+  "keywords": [
+    "aeo",
+    "geo",
+    "ai-search",
+    "seo",
+    "crypto",
+    "defi",
+    "web3",
+    "llms-txt"
+  ],
   "icon": "./.claude-plugin/icon.png",
   "skills": [
     "./skills/web3-aeo-checker",
