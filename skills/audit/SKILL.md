@@ -26,6 +26,9 @@ Diagnose a URL's AI search visibility. Returns a 0–100 composite GEO Score wit
 - Ranked findings with severity × confidence × projected impact
 - Recommended fix command for each finding
 
+## Always include
+External metrics and site check, without asking the user: Ahrefs DR (client and 1 or 2 top competitors), PageSpeed mobile, SimilarWeb, text without JavaScript, robots.txt, sitemap, llms.txt, schema, Google index. Method: `../../web3/external-metrics.md`. The Python CLI does not collect Ahrefs, PageSpeed, SimilarWeb or Google index data; use a browser or web fetch.
+
 ## Run
 ```bash
 python3 scripts/audit.py --url https://example.com --profile saas

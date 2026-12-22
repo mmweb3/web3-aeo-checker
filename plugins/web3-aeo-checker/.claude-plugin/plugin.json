@@ -1,7 +1,7 @@
 {
   "name": "web3-aeo-checker",
   "displayName": "0iq Web3 AEO Checker",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "0iq Web3 AEO Checker by Oleksii Sorokin, 0iq Marketing: checks whether ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews can find, trust and cite a website, with extra checks for crypto, DeFi and fintech. GEO score, entity footprint, token facts, AI answer test.",
   "author": {
     "name": "Oleksii Sorokin, 0iq Marketing",

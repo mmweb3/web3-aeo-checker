@@ -9,9 +9,10 @@
 | **Site audit** | 0-100 GEO score across crawler access, content citability, schema and entity signals. Every finding labelled Confirmed, Likely or Hypothesis. |
 | **Web3 entity footprint** | Presence and consistency check across CoinGecko, CoinMarketCap, DefiLlama, L2BEAT, block explorers, GitHub, audit reports and Wikidata, plus trust signals (licences, proof of reserves). |
 | **Token facts** | Ready-to-paste llms.txt "Key facts" section and Organization/FAQPage JSON-LD built from facts you confirm. |
-| **AI answer test** | Guided test with 15 buyer questions (crypto or fintech preset): mention rate, top-3 rate, competitors named, sources cited, wrong facts. |
+| **AI answer test** | 5 to 15 buyer questions, each asked 2 to 5 times, at least 50 answers across ChatGPT, Claude, Gemini, Perplexity and Google AI Overview. Result: "named in X of N answers" per engine, top 10 competitors, pages to get into, wrong facts. |
+| **External metrics** | In every audit: Ahrefs DR against your top competitors, PageSpeed mobile, SimilarWeb traffic, text without JavaScript, robots.txt, sitemap, llms.txt, schema, Google index. |
 | **Why the competitor won** | Asks each assistant why it picked a competitor, then checks every stated reason against the sources it cited and your footprint gaps, labelled Confirmed or Hypothesis. |
-| **One-page report** | Score, top 3 fixes, footprint gaps and the domains AI cites in your category. |
+| **One-page report** | "Named in X of N answers", top 10 competitors, DR, PageSpeed and SimilarWeb with source and date, top 3 fixes. |
 
 ## Install
 
@@ -47,7 +48,8 @@ Then ask Claude:
 
 ## Files added by 0iq
 
-- `web3/entity-footprint.md`, `web3/token-facts.md`, `web3/answer-test.md`
+- `web3/entity-footprint.md`, `web3/token-facts.md`, `web3/answer-test.md`, `web3/external-metrics.md`
+- `scripts/word_count.py`
 - `presets/crypto.md`, `presets/fintech.md`
 - `templates/report-one-page.md`
 

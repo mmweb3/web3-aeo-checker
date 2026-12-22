@@ -1,6 +1,6 @@
 ---
 name: web3-aeo-checker
-description: "0iq Web3 AEO Checker (fork of best-aeo-skill, MIT). Checks whether ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews can find, trust and cite a website, with extra checks for crypto, DeFi and fintech projects (CoinGecko, DefiLlama, explorers, audits, token facts). Computes a 0-100 GEO Score across 4 vectors (Technical, Citability, Schema, Entity), runs a guided AI answer test, and outputs a one-page report. Use this skill when the user mentions GEO, AEO, AI search optimization, ChatGPT visibility, answer engine optimization, generative engine optimization, llms.txt, AI Overviews, AI citation, Perplexity ranking, Claude search visibility, web3 AEO, crypto SEO, token visibility, or asks how to make a website or crypto project citable by LLM-powered search engines."
+description: "0iq Web3 AEO Checker (fork of best-aeo-skill, MIT). Checks whether ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews can find, trust and cite a website, with extra checks for crypto, DeFi and fintech projects (CoinGecko, DefiLlama, explorers, audits, token facts). Computes a 0-100 GEO Score across 4 vectors (Technical, Citability, Schema, Entity), runs an AI answer test (named in X of N answers), collects Ahrefs DR, PageSpeed and SimilarWeb, and outputs a one-page report. Use this skill when the user mentions GEO, AEO, AI search optimization, ChatGPT visibility, answer engine optimization, generative engine optimization, llms.txt, AI Overviews, AI citation, Perplexity ranking, Claude search visibility, web3 AEO, crypto SEO, token visibility, or asks how to make a website or crypto project citable by LLM-powered search engines."
 ---
 
 # best-aeo-skill — The Skill
@@ -41,6 +41,8 @@ Trigger this skill when the user asks any of:
 - "Fix my robots.txt for AI bots"
 
 When invoked, default to running `audit` on the provided URL and presenting a confidence-labeled findings list. Never present recommendations without confidence labels.
+
+Every audit, for any type of site, also includes the external metrics and site check in `web3/external-metrics.md`: Ahrefs DR, PageSpeed mobile, SimilarWeb, text without JavaScript, robots.txt, sitemap, llms.txt, schema and Google index. Collect them without asking the user first. If something cannot be checked, say so; never estimate it.
 
 ---
 
@@ -826,12 +828,15 @@ This skill is built on peer-reviewed research and empirical analysis.
 
 ## 0iq additions (Web3 AEO Checker)
 
+### In every audit
+**External metrics and site check** (`web3/external-metrics.md`): required, no need to ask the user. Compare Ahrefs DR with the 1 or 2 competitors AI names most.
+
 ### When the project is crypto, DeFi, web3 or fintech
 Run the main audit, then add these steps:
 
 1. **Entity footprint** (`web3/entity-footprint.md`): presence and consistency on CoinGecko, CoinMarketCap, DefiLlama, L2BEAT, block explorers, GitHub, audits, Wikidata and company profiles, plus trust signals (licences, audits, proof of reserves). Fold the findings into the Entity vector.
 2. **Token facts** (`web3/token-facts.md`): generate an llms.txt "Key facts" section and Organization/FAQPage JSON-LD from facts the user confirms. Never invent addresses, numbers or licences.
-3. **AI answer test** (`web3/answer-test.md`): build questions from `presets/crypto.md` (exchanges, wallets, tokens, DeFi) or `presets/fintech.md` (neobanks, EMIs, payments), guide the user through asking them, and score mention rate, top-3 rate and wrong facts. Then ask why each competitor was chosen and check every stated reason against its cited sources and footprint gaps; never present the assistant's own explanation as proof.
+3. **AI answer test** (`web3/answer-test.md`): build questions from `presets/crypto.md` (exchanges, wallets, tokens, DeFi) or `presets/fintech.md` (neobanks, EMIs, payments), in four groups (category, niche, trust, and investor if the project is raising). Ask 5 to 15 questions 2 to 5 times each, for at least 50 answers, in ChatGPT, Claude, Gemini, Perplexity and Google AI Overview with no history or personalisation, split by engine across parallel agents when available. Report "named in X of N answers" per engine, the top 10 competitors by number of answers, and the pages AI cites that the client should get into. Then ask why the leading competitors were chosen and check every stated reason against its cited sources and footprint gaps; never present the assistant's own explanation as proof.
 4. **Report**: when the user wants a short deliverable, fill `templates/report-one-page.md`.
 
 Trigger this mode when the brand is an exchange, wallet, token, protocol, chain, payment or banking product, or when the user says "web3", "crypto preset" or "fintech preset".
@@ -855,4 +860,4 @@ MIT — use, fork, ship. Star ⭐ on GitHub if it helps.
 
 ---
 
-*0iq Web3 AEO Checker v1.2.0 · based on best-aeo-skill v1.0.0 (May 2026) · MIT*
+*0iq Web3 AEO Checker v1.3.0 · based on best-aeo-skill v1.0.0 (May 2026) · MIT*
