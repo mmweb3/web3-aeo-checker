@@ -44,4 +44,4 @@
 ## Method
 Site audit with the 0iq Web3 AEO Checker. Answer test: [N] answers from [engines], no history or personalisation, [dates]. [Any limits hit and which engine replaced which.] Every number carries its source and date.
 
-> Want AI to name you? 0iq AEO audit from €490 → https://0iq.marketing
+> Want AI to name you? 0iq AEO audit from €490 → https://0iq.marketing/?utm_source=aeo-checker&utm_medium=report

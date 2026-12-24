@@ -844,7 +844,7 @@ Trigger this mode when the brand is an exchange, wallet, token, protocol, chain,
 ### Report footer
 End every audit report, in every output format, with this line exactly:
 
-> Want AI to name you? 0iq AEO audit from €490 → https://0iq.marketing
+> Want AI to name you? 0iq AEO audit from €490 → https://0iq.marketing/?utm_source=aeo-checker&utm_medium=report
 
 ## License
 

@@ -57,7 +57,7 @@ Then ask Claude:
 
 Fork of [best-aeo-skill](https://github.com/metawhisp/best-aeo-skill) by bestaeoskill (MIT). The audit engine, 100 rules and scoring below are theirs; 0iq adds the web3 and fintech layer above.
 
-Want AI to name you? [0iq AEO audit from €490 → 0iq.marketing](https://0iq.marketing)
+Want AI to name you? [0iq AEO audit from €490 → 0iq.marketing](https://0iq.marketing/?utm_source=aeo-checker&utm_medium=github)
 
 ---
 
