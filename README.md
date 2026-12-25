@@ -46,6 +46,8 @@ Then ask Claude:
 - [CoinGecko, CoinMarketCap, DefiLlama: the listings checklist AI assistants read](https://0iq.marketing/blog/coingecko-coinmarketcap-defillama-the-listings-checklist-ai-assistants-read/)
 - [What is AEO for crypto?](https://0iq.marketing/blog/what-is-aeo-for-crypto/)
 
+Another free skill from us: [ai-model-pricing-calculator](https://github.com/mmweb3/ai-model-pricing-calculator) estimates what a marketing task costs on GPT, Claude, Gemini and other models.
+
 ## Files added by 0iq
 
 - `web3/entity-footprint.md`, `web3/token-facts.md`, `web3/answer-test.md`, `web3/external-metrics.md`
